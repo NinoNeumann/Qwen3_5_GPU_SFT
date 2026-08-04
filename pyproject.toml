@@ -51,6 +51,8 @@ gpu = [
     "pandarallel",
     # NLP / dataset utils
     "jsonlines==4.0.0",
+    "pyarrow",
+    "zstandard",
     "ftfy==6.1.3",
     "nltk==3.9.1",
     "py-cpuinfo==9.0.0",

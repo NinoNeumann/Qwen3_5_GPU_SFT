@@ -22,6 +22,15 @@ from .sft_data_collator import (
     MultiModalDataCollatorForSupervisedDataset,
 )
 
+from .wam_qwen35_dataloader import (
+    WAMQwen35Collator,
+    WAMQwen35DataConfig,
+    WAMQwen35Dataset,
+    build_wam_qwen35_dataloader,
+    decode_ego_status,
+    parse_rendered_prompt,
+    serialize_trajectory,
+)
 
 
 __all__ = [
@@ -36,4 +45,11 @@ __all__ = [
     "MMPlugin",
     "DataCollatorForSupervisedDataset",
     "MultiModalDataCollatorForSupervisedDataset",
+    "WAMQwen35Collator",
+    "WAMQwen35DataConfig",
+    "WAMQwen35Dataset",
+    "build_wam_qwen35_dataloader",
+    "decode_ego_status",
+    "parse_rendered_prompt",
+    "serialize_trajectory",
 ]
